@@ -1,0 +1,74 @@
+
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ede2e2;
+  padding: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  width: 50%;
+ 
+}
+
+.actions button {
+  margin-left: 5px;
+  background: rgb(202, 44, 44);
+  color: #eee;
+  padding: 5px;
+  width: 20vh;
+}
+
+.actions button.edit {
+  background: rgb(23, 143, 23);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ccc;
+    height: 175px;
+    border-radius: 30px;
+    box-sizing: 10px;
+    margin: 10px;
+    width: 200vh;
+    margin-left: 50px;
+   
+
+}
+
+#contactList{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-weight: bold;
+  align-items: center;
+  padding-top: 3px; 
+  
+}
+
+button{
+  width: 125px;
+  height: 30px;
+  background-color: #3134e0;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  box-shadow: inset;
+  border-radius: 5px;
+
+}
+
+input{
+  width: 300px;
+  height: 30px;
+  border-radius: 5px;
+  box-shadow: 20px;
+  border: none;
+  padding: 6px;
+}
+
